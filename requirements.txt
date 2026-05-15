@@ -1,0 +1,14 @@
+# VPN Float App Dependencies
+#
+# This project uses only Python standard library modules.
+# No external dependencies required.
+
+# Standard library modules used:
+# - tkinter (GUI)
+# - subprocess (System commands)
+# - winreg (Windows Registry)
+# - json (Configuration)
+# - locale (Encoding)
+# - ctypes (Admin check)
+# - threading (Async operations)
+# - pathlib (Path handling)
